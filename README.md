@@ -1,4 +1,4 @@
 # myfirstcode
 first git repo
 <br>
-by mohit
+by mohit (@vitstudent)
